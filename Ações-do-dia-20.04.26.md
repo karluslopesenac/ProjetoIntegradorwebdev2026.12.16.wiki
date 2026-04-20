@@ -1,0 +1,1 @@
+Hoje nos atualizamos os scripts sql do nosso projeto e nos adicionamos a função administrador e revogá-lo.
