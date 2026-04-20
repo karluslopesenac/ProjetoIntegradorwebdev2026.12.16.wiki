@@ -1,1 +1,1 @@
-Hoje nos atualizamos os scripts sql do nosso projeto e nos adicionamos a função administrador e revogá-lo.
+Hoje nos atualizamos os scripts sql do nosso projeto e nos adicionamos a função administrador e revogá-lo e começamos a estudar o projeto integrador que será em breve apresentado.
