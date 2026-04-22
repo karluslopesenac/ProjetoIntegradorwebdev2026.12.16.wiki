@@ -1,0 +1,1 @@
+Hoje ouve uma mudança de sala e nos tivemos que refazer um banco de dados para poder abrir a nossa loja na máquina.
